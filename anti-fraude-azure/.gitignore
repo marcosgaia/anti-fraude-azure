@@ -1,0 +1,17 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# VSCode
+.vscode/
+
+# Azure Functions local
+local.settings.json
+
+# OS
+.DS_Store
+Thumbs.db

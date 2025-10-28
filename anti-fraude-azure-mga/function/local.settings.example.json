@@ -1,0 +1,14 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "DOCINTEL_ENDPOINT": "https://SEU_RECURSO.cognitiveservices.azure.com/",
+    "DOCINTEL_KEY": "SUA_CHAVE",
+    "STORAGE_ACCOUNT": "stfraude123",
+    "CONTAINER_IN": "entrada",
+    "CONTAINER_OK": "analise",
+    "CONTAINER_BAD": "suspeitos",
+    "CONTAINER_EVID": "evidencias"
+  }
+}
